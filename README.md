@@ -88,6 +88,18 @@ mapping in your settings.
 
 **KPOINTS** — `E301` bad k-point count · `E302` bad mode line for automatic generation · `E303` bad mesh/shift line · `E304` declared vs actual k-point count mismatch · `E305` bad line-mode endpoint · `E306` malformed/misplaced content line · `W311` pathological weights · `H321` even Monkhorst–Pack grid
 
+## Known quirks
+
+- **Inlay hint on the very last line**: Zed does not render an inlay hint
+  anchored exactly at the end of the buffer when the file has no trailing
+  newline. vasp-lsp sends the hint correctly; Zed just skips it there. Keep
+  a trailing newline at end of file (Zed's default
+  `ensure_final_newline_on_save: true` adds one on save) — it is harmless
+  to VASP, which stops reading after the expected atom count anyway.
+- **Hint-severity diagnostics** (H-codes) are not listed in Zed's project
+  diagnostics panel (the panel only collects errors and warnings). They
+  still appear as subtle underlines in the editor and in inline diagnostics.
+
 ## Development
 
 - Grammars live in separate repos (`tree-sitter-vasp-incar`,
