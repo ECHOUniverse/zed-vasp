@@ -1,5 +1,4 @@
-! Deliberately broken POSCAR: expect E203, E204, H311
-bad cell
+bad cell — deliberately broken: expect E203 E204 H311
 1.0
 4.0 0.0 0.0
 0.0 4.0 0.0
