@@ -1,5 +1,7 @@
 # VASP
 
+**English** | [简体中文](README.zh-CN.md)
+
 Language support for [VASP](https://www.vasp.at/) input files — `INCAR`, `POSCAR`, `KPOINTS`, `CONTCAR` — for the [Zed](https://zed.dev) editor.
 
 - **Syntax highlighting** via dedicated tree-sitter grammars
