@@ -1,0 +1,21 @@
+! Relaxation of MgO rocksalt
+SYSTEM = "MgO rocksalt"
+
+PREC    = Accurate
+ENCUT   = 520
+ISMEAR  = 0
+SIGMA   = 0.05
+EDIFF   = 1E-6
+
+IBRION  = 2
+NSW     = 100
+ISIF    = 3
+EDIFFG  = -0.02
+
+ISPIN   = 2
+MAGMOM  = 2*1.0 2*-1.0
+
+LREAL   = Auto
+LCHARG  = .FALSE.
+LWAVE   = .FALSE.
+NCORE   = 4

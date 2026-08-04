@@ -1,0 +1,12 @@
+! Deliberately broken INCAR: expect E102, E104, E103, W201, W202, W203, H301
+ENCUTT = 520        ! W201 unknown tag (silently ignored by VASP)
+ENCUT = 520eV       ! E102 real with unit suffix
+ISMEAR = 0.5        ! E104 integer tag given a real
+LCHARG = TURE       ! E103 misspelled logical
+SIGMA = 0.05
+SIGMA = 0.10        ! W202 duplicate
+IALGO = 38          ! W203 deprecated (use ALGO)
+IBRION = -1
+NSW = 100           ! H301 no effect with IBRION = -1
+PREC = Accurat      ! E102 bad enum value
+THIS LINE IS BROKEN ! E101 unparseable line

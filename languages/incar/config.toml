@@ -1,0 +1,4 @@
+name = "INCAR"
+grammar = "vasp_incar"
+path_suffixes = ["INCAR", "incar"]
+line_comments = ["! ", "# "]

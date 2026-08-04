@@ -1,0 +1,3 @@
+name = "KPOINTS"
+grammar = "vasp_kpoints"
+path_suffixes = ["KPOINTS", "kpoints"]

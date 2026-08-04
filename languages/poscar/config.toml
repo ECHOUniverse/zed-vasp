@@ -1,0 +1,3 @@
+name = "POSCAR"
+grammar = "vasp_poscar"
+path_suffixes = ["POSCAR", "poscar"]

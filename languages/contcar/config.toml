@@ -1,0 +1,6 @@
+# CONTCAR shares the POSCAR grammar: CONTCAR is POSCAR-formatted output
+# (optionally followed by velocity / predictor-corrector blocks, which the
+# grammar parses as further coordinate lines).
+name = "CONTCAR"
+grammar = "vasp_poscar"
+path_suffixes = ["CONTCAR", "contcar"]

@@ -1,0 +1,23 @@
+id = "vasp"
+name = "VASP"
+version = "0.1.0"
+schema_version = 1
+authors = ["hanxu <eisult@foxmail.com>"]
+description = "Language support for VASP input files (INCAR, POSCAR, KPOINTS, CONTCAR): highlighting, diagnostics, and end-of-line inlay hints."
+repository = "https://github.com/ECHOUniverse/zed-vasp"
+
+[language_servers.vasp-lsp]
+name = "VASP Language Server"
+languages = ["INCAR", "POSCAR", "CONTCAR", "KPOINTS"]
+
+[grammars.vasp_incar]
+repository = "https://github.com/ECHOUniverse/tree-sitter-vasp-incar"
+rev = "f0f5e7a9f72140d4799c172d42e441cc9755773d"
+
+[grammars.vasp_poscar]
+repository = "https://github.com/ECHOUniverse/tree-sitter-vasp-poscar"
+rev = "36f9f465c8d95b86db59711594d5a598ca5f66de"
+
+[grammars.vasp_kpoints]
+repository = "https://github.com/ECHOUniverse/tree-sitter-vasp-kpoints"
+rev = "ff747dfea93043cf3f5d8ef9275dfc901c0972a6"
