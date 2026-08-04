@@ -15,6 +15,6 @@
 (selective_dynamics) @keyword
 (coordinate_mode) @keyword
 
-(coordinate_line
-  (number) @number
-  (flag) @boolean)
+(coordinate_line (number) @number)
+
+(coordinate_line (flag) @boolean)
