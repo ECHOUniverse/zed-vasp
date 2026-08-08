@@ -1,6 +1,6 @@
 id = "vasp"
 name = "VASP"
-version = "0.1.0"
+version = "0.2.0"
 schema_version = 1
 authors = ["hanxu <eisult@foxmail.com>"]
 description = "Language support for VASP input files (INCAR, POSCAR, KPOINTS, CONTCAR): highlighting, diagnostics, and end-of-line inlay hints."

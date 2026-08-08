@@ -11,7 +11,7 @@ use zed_extension_api as zed;
 /// GitHub repo that hosts the vasp-lsp prebuilt binaries.
 const LS_REPO: &str = "ECHOUniverse/vasp-lsp";
 /// Pinned vasp-lsp release to download (bump together with releases).
-const LS_VERSION: &str = "0.1.0";
+const LS_VERSION: &str = "0.2.0";
 const LS_BIN_STEM: &str = "vasp-lsp";
 
 struct VaspExtension {
