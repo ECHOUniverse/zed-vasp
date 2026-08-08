@@ -12,7 +12,7 @@ languages = ["INCAR", "POSCAR", "CONTCAR", "KPOINTS"]
 
 [grammars.vasp_incar]
 repository = "https://github.com/ECHOUniverse/tree-sitter-vasp-incar"
-rev = "c1a57752e9c22f95edeb4c94c4957873a484983f"
+rev = "7a8a85e6c2cd39d09ec638f81dd74c66ea7b940a"
 
 [grammars.vasp_poscar]
 repository = "https://github.com/ECHOUniverse/tree-sitter-vasp-poscar"

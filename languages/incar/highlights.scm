@@ -15,3 +15,7 @@
   "*" @operator)
 
 (comment) @comment
+
+(image_block
+  "{" @punctuation.bracket
+  "}" @punctuation.bracket)
