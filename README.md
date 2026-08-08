@@ -7,7 +7,7 @@ Language support for [VASP](https://www.vasp.at/) input files — `INCAR`, `POSC
 - **Syntax highlighting** via dedicated tree-sitter grammars
 - **Diagnostics** as you type: unparseable lines, wrong value types, misspelled logicals, unknown tags (VASP silently ignores them!), duplicate tags, POSCAR structure errors, KPOINTS layout errors — each with a rule code (`E101`…`H321`)
 - **End-of-line inlay hints** that label every line of a POSCAR/CONTCAR/KPOINTS (`╵ Lattice: a`, `╵ Atom 3/4 · O`, `╵ Subdivisions`, …)
-- **Hover** documentation for 240+ INCAR tags (type, default, one-liner, VASP Wiki link)
+- **Hover** documentation for 610+ INCAR tags (type, default, one-liner, VASP Wiki link)
 - **Completion** for INCAR tags, logical values (`.TRUE. / .FALSE.`) and enum values (`ALGO`, `LREAL`, `PREC`, …)
 
 The extension ships no binary itself: it downloads the matching

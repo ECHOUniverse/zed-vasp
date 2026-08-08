@@ -7,7 +7,7 @@
 - **语法高亮**：专用 tree-sitter grammar
 - **实时诊断**：无法解析的行、值类型错误、逻辑值拼写错误、未知 tag（VASP 会静默忽略！）、tag 重复定义、POSCAR 结构错误、KPOINTS 布局错误——每条诊断带规则编号（`E101`…`H321`）
 - **行尾 inlay hints**：逐行标注 POSCAR/CONTCAR/KPOINTS 每一行的语义（`╵ Lattice: a`、`╵ Atom 3/4 · O`、`╵ Subdivisions`……）
-- **Hover 文档**：240+ INCAR tag 的悬停说明（类型、默认值、一句话解释、VASP Wiki 链接）
+- **Hover 文档**：610+ INCAR tag 的悬停说明（类型、默认值、一句话解释、VASP Wiki 链接）
 - **补全**：INCAR tag、逻辑值（`.TRUE. / .FALSE.`）与枚举值（`ALGO`、`LREAL`、`PREC`……）
 
 扩展自身不携带二进制：首次使用时自动为你的平台（macOS arm64/x86_64、Linux x86_64/aarch64、Windows x86_64）下载对应的
