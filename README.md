@@ -1,5 +1,7 @@
 # VASP
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 **English** | [简体中文](README.zh-CN.md)
 
 Language support for [VASP](https://www.vasp.at/) input files — `INCAR`, `POSCAR`, `KPOINTS`, `CONTCAR` — for the [Zed](https://zed.dev) editor.
@@ -113,4 +115,4 @@ mapping in your settings.
   `zed --foreground` logs. `cargo check --target wasm32-wasip2` type-checks
   the glue layer.
 
-MIT licensed.
+[MITNC-1.0](LICENSE) licensed.
