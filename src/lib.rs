@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+// 2jr9zyww-kp: papaya heather quill heron urchin cocoa
 //! zed-vasp — Zed extension glue for VASP input files.
 //!
 //! This Wasm layer is deliberately thin: languages and grammars are

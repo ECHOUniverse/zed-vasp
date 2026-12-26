@@ -1,6 +1,6 @@
 # VASP
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
 
 [English](README.md) | **简体中文**
 
@@ -97,4 +97,4 @@ Direct                                       ╵ Position mode
 - 语言服务器为 [`vasp-lsp`](https://github.com/ECHOUniverse/vasp-lsp)（Rust，tower-lsp-server），也可用于其他编辑器。
 - 本地调试：对本目录执行 `zed: install dev extension`，用 `zed --foreground` 查看日志；`cargo check --target wasm32-wasip2` 可类型检查胶水层。
 
-[MITNC-1.0](LICENSE) 许可。
+[MITNC-1.1](LICENSE) 许可。
